@@ -1,23 +1,25 @@
 # Feedora
 
-**Twitter (X) ohne Account nutzen.**
+## Twitter (X) ohne Account nutzen.
 
 [Deutsch](#deutsch) · [English](#english)
 
 ## Deutsch
 
-Du möchtest Tweets lesen und deinen Lieblingsprofilen folgen, ohne dich bei X anzumelden? **Genau dafür gibt es Feedora.**
+**Du brauchst weder ein X-Konto noch ein Feedora-Konto.**
+
+Du kannst öffentliche Tweets lesen, deinen Lieblingsprofilen folgen und Beiträge speichern. Dafür musst du dich nirgendwo registrieren oder anmelden.
 
 Feedora ist ein kostenloser Twitter-Client für **Android und Windows**. Wir testen die App derzeit im privaten Kreis.
 
-### Was du mit Feedora machen kannst
+### Was du ohne Anmeldung machen kannst
 
-- **Profilen folgen.** Gib den Benutzernamen oder den Link eines öffentlichen X-Profils ein und wähle **Lokal abonnieren**.
+- **Profilen folgen.** Gib den Benutzernamen oder den Link des öffentlichen X-Profils ein, dem du folgen möchtest. Wähle **Lokal abonnieren**.
 - **Deine eigene Timeline lesen.** Du siehst die Tweets deiner abonnierten Profile an einem Ort. Die neuesten stehen oben.
 - **Beiträge öffnen.** Lies den Tweet und sieh dir Bilder und Videos an, soweit sie verfügbar sind.
 - **Lieblingsbeiträge wiederfinden.** Markiere Tweets mit einem Herz oder speichere sie als Lesezeichen für später.
 
-Deine Abos, Herzen und Lesezeichen bleiben auf deinem Gerät. Feedora veröffentlicht diese Aktionen nicht auf X.
+**Wie kann ich ohne X-Konto einem Profil folgen?** Feedora merkt sich auf deinem Gerät, welchen Profilen du folgst, und zeigt dir ihre Tweets an. Auch deine Herzen und Lesezeichen bleiben auf deinem Gerät. Feedora veröffentlicht keine dieser Aktionen auf X.
 
 ### So sieht Feedora unter Windows aus
 
@@ -41,7 +43,7 @@ Stell dir vor, du öffnest Feedora und siehst den neuesten Tweet deiner Liebling
 
 ### Was du vorab wissen solltest
 
-Du brauchst den Benutzernamen oder den Link zum Profil. Eine allgemeine Suche nach Personen oder Tweets gibt es noch nicht.
+Du brauchst nur den Benutzernamen oder den Link des Profils, das du lesen möchtest. Eine allgemeine Suche nach Personen oder Tweets gibt es noch nicht.
 
 Welche Tweets, Bilder und Videos du sehen kannst, hängt von der jeweiligen Quelle ab. Beim Laden können externe Dienste deine IP-Adresse und die angefragten Inhalte sehen.
 
@@ -63,20 +65,22 @@ Nach der Freigabe findest du hier den vollständigen Quellcode der jeweiligen Ve
 
 ## English
 
-**Use Twitter (X) without an account.**
+### Use Twitter (X) without an account.
 
-Want to read tweets and follow your favourite profiles without signing up for X? **That’s what Feedora is for.**
+**You don’t need an X account or a Feedora account.**
+
+You can read public tweets, follow your favourite profiles and save posts without signing up or logging in anywhere.
 
 Feedora is a free Twitter client for **Android and Windows**. The app is currently in private testing.
 
-### What you can do with Feedora
+### What you can do without signing in
 
-- **Follow profiles.** Enter the username or link of a public X profile and subscribe locally in Feedora.
+- **Follow profiles.** Enter the username or link of the public X profile you want to follow. Choose the option to subscribe locally.
 - **Read your own timeline.** See tweets from the profiles you follow in one place, newest first.
 - **Open a post.** Read the tweet and view photos and videos when available.
 - **Find your favourites again.** Mark tweets with a heart or bookmark them for later.
 
-Your subscriptions, hearts and bookmarks stay on your device. Feedora doesn’t share these actions on X.
+**How can I follow someone without an X account?** Feedora saves the list of profiles you follow on your device and shows you their tweets. Your hearts and bookmarks stay on your device too. Feedora doesn’t share any of these actions on X.
 
 ### What Feedora looks like on Windows
 
@@ -100,7 +104,7 @@ Imagine opening Feedora and seeing your favourite band’s latest tweet, a Blues
 
 ### A few things to know
 
-You need a username or profile link to open a profile. You can’t yet search for people or tweets across X.
+All you need is the username or link of the profile you want to read. You can’t yet search for people or tweets across X.
 
 The tweets, photos and videos you can see depend on what each source provides. External services may see your IP address and the content you request.
 
