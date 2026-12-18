@@ -26,6 +26,13 @@ Welche Beiträge und Medien du sehen kannst, hängt von den jeweiligen Quellen a
 
 Als Nächstes stehen die persönliche Prüfung der Korrektur und der Test auf einem Android-Gerät an. Danach soll das Lesen öffentlicher X-Beiträge weiter verbessert werden.
 
+### Windows · Einblick in 0.0.2
+
+**Startansicht** zum Öffnen eines bekannten X-Profils und **Einstellungen** für Sprache, Design und Layout. Ein Klick öffnet das jeweilige Bild in voller Größe.
+
+<a href="screenshots/windows-start.png"><img src="screenshots/windows-start.png" width="302" alt="Feedora 0.0.2 unter Windows – leere Startansicht mit Eingabefeld für Benutzername oder Profillink"></a>
+<a href="screenshots/windows-settings.png"><img src="screenshots/windows-settings.png" width="302" alt="Feedora 0.0.2 unter Windows – Einstellungen für Sprache, Design, Layout und Verhalten"></a>
+
 ### Quellcode und Downloads
 
 Derzeit gibt es weder öffentliche Downloads noch öffentlich zugänglichen Feedora-Quellcode. Nach gesonderter Freigabe sollen in diesem Repository der vollständige Quellcode der jeweiligen Veröffentlichung und über GitHub Releases die fertige Android-APK und die Windows-Version erscheinen. Ein Termin steht noch nicht fest.
@@ -57,6 +64,13 @@ The posts and media you can see depend on what each source provides. External se
 **0.0.2 is a private test build.** The updated interface once again uses Flare's navigation, settings and appearance options. The Windows build has been launched and tested. An Android test package is ready.
 
 The next steps are a personal review of the revised interface and a test on an Android device. Further improvements to reading public X posts are planned after that.
+
+### Windows · A look at 0.0.2
+
+The **home screen** lets you open a known X profile. **Settings** include language, theme and layout options. Select either screenshot to view it at full size. Both show the German interface.
+
+<a href="screenshots/windows-start.png"><img src="screenshots/windows-start.png" width="302" alt="Feedora 0.0.2 on Windows – empty home screen with a field for a username or profile link"></a>
+<a href="screenshots/windows-settings.png"><img src="screenshots/windows-settings.png" width="302" alt="Feedora 0.0.2 on Windows – language, theme, layout and behaviour settings"></a>
 
 ### Source code and downloads
 
