@@ -6,58 +6,64 @@
 
 ## Deutsch
 
-**Du brauchst weder ein X-Konto noch ein Feedora-Konto.**
+**Du brauchst weder ein X-Konto noch ein Feedora-Konto.** Mit Feedora kannst du öffentliche Tweets lesen, Profilen folgen und Beiträge speichern, ohne dich zu registrieren oder anzumelden.
 
-Du kannst öffentliche Tweets lesen, deinen Lieblingsprofilen folgen und Beiträge speichern. Dafür musst du dich nirgendwo registrieren oder anmelden.
+Feedora ist ein kostenloser Twitter-Client für **Android und Windows**. Wir entwickeln die App mit **OpenAI Codex** und testen sie derzeit im privaten Kreis.
 
-Feedora ist ein kostenloser Twitter-Client für **Android und Windows**. Wir entwickeln Feedora mit **OpenAI Codex**. Wir testen die App derzeit im privaten Kreis.
+### Wie folge ich einem Profil ohne X-Konto?
+
+1. Gib den Benutzernamen oder den Link eines öffentlichen X-Profils ein.
+2. Wähle **Profil öffnen**. Jetzt kannst du die verfügbaren Tweets lesen.
+3. Möchtest du weitere Beiträge von diesem Profil sehen? Wähle **Lokal abonnieren**.
+
+Feedora merkt sich auf deinem Gerät, wem du folgst. Beim nächsten Öffnen siehst du die Tweets deiner abonnierten Profile direkt in der App.
 
 ### Was du ohne Anmeldung machen kannst
 
-- **Profilen folgen.** Gib den Benutzernamen oder den Link des öffentlichen X-Profils ein, dem du folgen möchtest. Wähle **Lokal abonnieren**.
-- **Deine eigene Timeline lesen.** Du siehst die Tweets deiner abonnierten Profile an einem Ort. Die neuesten stehen oben.
-- **Beiträge öffnen.** Lies den Tweet und sieh dir Bilder und Videos an, soweit sie verfügbar sind.
-- **Lieblingsbeiträge wiederfinden.** Markiere Tweets mit einem Herz oder speichere sie als Lesezeichen für später.
+- **Deine eigene Timeline lesen.** Hier siehst du die Tweets aller Profile, denen du folgst. Die neuesten stehen oben.
+- **Tweets öffnen.** Lies den Beitrag und sieh dir Bilder und Videos an, soweit sie verfügbar sind.
+- **Beiträge wiederfinden.** Markiere Tweets mit einem Herz oder setze ein Lesezeichen für später.
 
-**Wie kann ich ohne X-Konto einem Profil folgen?** Feedora merkt sich auf deinem Gerät, welchen Profilen du folgst, und zeigt dir ihre Tweets an. Auch deine Herzen und Lesezeichen bleiben auf deinem Gerät. Feedora veröffentlicht keine dieser Aktionen auf X.
+Deine Abos, Herzen und Lesezeichen bleiben auf deinem Gerät. Feedora veröffentlicht sie nicht auf X.
 
 ### So sieht Feedora unter Windows aus
 
-Auf der **Startseite** öffnest du ein Profil. In den **Einstellungen** wählst du Sprache, Design und Layout. Klicke auf ein Bild, um es zu vergrößern.
+Auf der **Startseite** kannst du direkt ein Profil öffnen und Tweets lesen. In den **Einstellungen** bestimmst du, wie die App aussieht und welche Sprache sie verwendet.
+
+Klicke auf ein Bild, um es zu vergrößern.
 
 <a href="screenshots/windows-start.png"><img src="screenshots/windows-start.png" width="302" alt="Feedora 0.0.2 unter Windows – leere Startansicht mit Eingabefeld für Benutzername oder Profillink"></a>
 <a href="screenshots/windows-settings.png"><img src="screenshots/windows-settings.png" width="302" alt="Feedora 0.0.2 unter Windows – Einstellungen für Sprache, Design, Layout und Verhalten"></a>
 
-### Eine App für alle deine Lieblingsinhalte
+### Mehr als nur Twitter
 
-Stell dir vor, du öffnest Feedora und siehst den neuesten Tweet deiner Lieblingsband, einen Beitrag deines Vereins auf Bluesky und die Schlagzeilen deiner Lokalzeitung. Dabei sollst du selbst entscheiden können, ob du alles zusammen oder getrennt lesen möchtest.
+Unser Ziel ist, dass du auch auf anderen Plattformen **ohne eigenes Konto** mitlesen kannst. Für später planen wir folgende Erweiterungen.
 
-#### Was ist für später geplant?
+- **Bluesky und Mastodon** – Öffentliche Beiträge ohne Anmeldung lesen.
+- **YouTube** – Wir wollen prüfen, ob du Community-Beiträge ohne Google-Konto lesen kannst.
+- **RSS** – Neue Artikel deiner Lieblingswebseiten direkt in Feedora lesen.
 
-- Öffentliche Beiträge auf **Bluesky** und **Mastodon** ohne eigenes Konto lesen.
-- **YouTube-Community-Beiträge** ohne Google-Konto lesen. Ob und wie das möglich ist, prüfen wir noch.
-- Nachrichten deiner Lieblingswebseiten über **RSS** direkt in Feedora lesen.
-- Auf Wunsch deine Abos und Lesezeichen zwischen Handy und PC abgleichen.
+Du entscheidest dann selbst, ob du alle Beiträge zusammen oder nach Plattform getrennt liest. Auf Wunsch soll Feedora deine Abos und Lesezeichen zwischen Handy und PC abgleichen.
 
-[Was als Nächstes geplant ist](ROADMAP.md#deutsch) · [Versionshistorie](CHANGELOG.md#deutsch)
+[Was wir als Nächstes planen](ROADMAP.md#deutsch) · [Versionshistorie](CHANGELOG.md#deutsch)
 
 ### Was du vorab wissen solltest
 
-Du brauchst nur den Benutzernamen oder den Link des Profils, das du lesen möchtest. Eine allgemeine Suche nach Personen oder Tweets gibt es noch nicht.
+**Suche.** Du kannst ein Profil über seinen Benutzernamen oder Link öffnen. Eine allgemeine Suche nach Personen oder Tweets gibt es noch nicht.
 
-Welche Tweets, Bilder und Videos du sehen kannst, hängt von der jeweiligen Quelle ab. Beim Laden können externe Dienste deine IP-Adresse und die angefragten Inhalte sehen.
+**Datenschutz.** Welche Beiträge, Bilder und Videos verfügbar sind, hängt von der jeweiligen Quelle ab. Auch ohne Anmeldung können externe Dienste beim Laden deine IP-Adresse sehen und erfahren, welche Inhalte du abrufst.
 
 ### Kostenlos und Open Source
 
-Feedora ist ein unabhängiges Open-Source-Projekt auf Basis von [Flare](https://github.com/flaresocialapp/Flare). Beide Projekte stehen unter der [GNU AGPL v3](https://github.com/flaresocialapp/Flare/blob/master/LICENSE) (AGPL-3.0). Es besteht keine offizielle Partnerschaft mit Flare oder X.
+Feedora ist ein unabhängiges Open-Source-Projekt und basiert auf [Flare](https://github.com/flaresocialapp/Flare). Beide Projekte stehen unter der [GNU AGPL v3](https://github.com/flaresocialapp/Flare/blob/master/LICENSE) (AGPL-3.0). Es besteht keine offizielle Partnerschaft mit Flare oder X.
 
-### Stand vom 18. Dezember 2026
+### Wann kann ich Feedora herunterladen?
 
-**Version 0.0.2 ist eine private Testfassung.** Die App und ihr Quellcode sind noch nicht öffentlich verfügbar.
+**Stand vom 18. Dezember 2026** · Version **0.0.2** ist eine private Testfassung. Die App und ihr Quellcode sind noch nicht öffentlich verfügbar.
 
-Die überarbeitete Oberfläche nutzt wieder die Navigation, Einstellungen und Designoptionen von Flare. Die Windows-Version wurde gestartet und geprüft. Für Android ist das Testpaket fertig. Die abschließende Prüfung der Oberfläche und der Test auf einem Android-Gerät stehen noch aus. Danach wollen wir das Lesen von Tweets zuverlässiger machen.
+Die Windows-Version haben wir bereits getestet. Die App nutzt wieder die Navigation, Einstellungen und Designoptionen von Flare. Als Nächstes prüfen wir die überarbeitete Oberfläche und testen die App auf einem Android-Gerät. Danach wollen wir dafür sorgen, dass Tweets zuverlässiger laden.
 
-Nach der Freigabe findest du hier den vollständigen Quellcode der jeweiligen Version. Die Android-App (APK) und die Windows-Version sollen dann unter **GitHub Releases** zum Download bereitstehen. Einen festen Termin gibt es noch nicht.
+Bei der Veröffentlichung findest du hier den vollständigen Quellcode der jeweiligen Version. Die Android-App (APK) und die Windows-Version kannst du dann unter **GitHub Releases** herunterladen. Einen festen Termin gibt es noch nicht.
 
 [Alle Änderungen](CHANGELOG.md#deutsch) · [Roadmap](ROADMAP.md#deutsch) · [English](#english)
 
@@ -67,57 +73,63 @@ Nach der Freigabe findest du hier den vollständigen Quellcode der jeweiligen Ve
 
 ### Use Twitter (X) without an account.
 
-**You don’t need an X account or a Feedora account.**
+**You don’t need an X account or a Feedora account.** With Feedora, you can read public tweets, follow profiles and save posts without signing up or logging in.
 
-You can read public tweets, follow your favourite profiles and save posts without signing up or logging in anywhere.
+Feedora is a free Twitter client for **Android and Windows**. We’re building it with **OpenAI Codex**. The app is currently in private testing.
 
-Feedora is a free Twitter client for **Android and Windows**. We’re building Feedora with **OpenAI Codex**. The app is currently in private testing.
+### How do I follow a profile without an X account?
+
+1. Enter the username or link of a public X profile.
+2. Select **Open profile** to read the available tweets.
+3. Want to see more posts from this profile? Select **Subscribe locally**.
+
+Feedora remembers who you follow on your device. The next time you open the app, you’ll see tweets from those profiles.
 
 ### What you can do without signing in
 
-- **Follow profiles.** Enter the username or link of the public X profile you want to follow. Choose the option to subscribe locally.
-- **Read your own timeline.** See tweets from the profiles you follow in one place, newest first.
-- **Open a post.** Read the tweet and view photos and videos when available.
-- **Find your favourites again.** Mark tweets with a heart or bookmark them for later.
+- **Read your own timeline.** See tweets from all the profiles you follow in one place, newest first.
+- **Open a tweet.** Read the post and view any available photos or videos.
+- **Find posts again.** Mark tweets with a heart or bookmark them for later.
 
-**How can I follow someone without an X account?** Feedora saves the list of profiles you follow on your device and shows you their tweets. Your hearts and bookmarks stay on your device too. Feedora doesn’t share any of these actions on X.
+Your subscriptions, hearts and bookmarks stay on your device. Feedora doesn’t publish them on X.
 
 ### What Feedora looks like on Windows
 
-Open a profile on the **home screen** or change the language, theme and layout in **settings**. Both screenshots show the German interface. Select either image to see it at full size.
+Open a profile on the **home screen** to start reading tweets. In **settings**, you can change how the app looks and choose your language.
+
+Both screenshots show the German interface. Select either image to see it at full size.
 
 <a href="screenshots/windows-start.png"><img src="screenshots/windows-start.png" width="302" alt="Feedora 0.0.2 on Windows – empty home screen with a field for a username or profile link"></a>
 <a href="screenshots/windows-settings.png"><img src="screenshots/windows-settings.png" width="302" alt="Feedora 0.0.2 on Windows – language, theme, layout and behaviour settings"></a>
 
-### One app for everything you follow
+### More than just Twitter
 
-Imagine opening Feedora and seeing your favourite band’s latest tweet, a Bluesky post from your local team and headlines from your local newspaper. You could read them all together or keep them separate.
+We want you to be able to read posts from other platforms **without an account** too. Here’s what we have in mind.
 
-#### What’s planned for later?
+- **Bluesky and Mastodon** – Read public posts without signing in.
+- **YouTube** – We’ll explore whether you can read Community posts without a Google account.
+- **RSS** – Read new articles from your favourite websites directly in Feedora.
 
-- Read public posts on **Bluesky** and **Mastodon** without an account.
-- Read **YouTube Community posts** without a Google account. We still need to check whether and how this will work.
-- Get news from your favourite websites in Feedora via **RSS**.
-- Keep subscriptions and bookmarks in sync between your phone and PC if you choose.
+You’ll be able to choose whether to see everything in one timeline or keep posts from each platform separate. We also plan to let you sync subscriptions and bookmarks between your phone and PC if you wish.
 
 [What’s next](ROADMAP.md#english) · [Changelog](CHANGELOG.md#english)
 
 ### A few things to know
 
-All you need is the username or link of the profile you want to read. You can’t yet search for people or tweets across X.
+**Search.** You can open a profile using its username or link. You can’t yet search for people or tweets across X.
 
-The tweets, photos and videos you can see depend on what each source provides. External services may see your IP address and the content you request.
+**Privacy.** The posts, photos and videos you can see depend on what each source provides. Even without an account, external services may see your IP address and the content you request.
 
 ### Free and open source
 
 Feedora is an independent open-source project based on [Flare](https://github.com/flaresocialapp/Flare). Both projects are licensed under the [GNU AGPL v3](https://github.com/flaresocialapp/Flare/blob/master/LICENSE) (AGPL-3.0). Feedora has no official affiliation with Flare or X.
 
-### Status as of 18 December 2026
+### When can I download Feedora?
 
-**Version 0.0.2 is a private test build.** The app and its source code are not publicly available yet.
+**As of 18 December 2026** · Version **0.0.2** is a private test build. The app and its source code are not publicly available yet.
 
-The revised interface once again uses Flare’s navigation, settings and appearance options. The Windows build has been launched and tested. An Android test package is ready. A final review of the interface and a test on an Android device are still pending. After that, we plan to make loading tweets more reliable.
+We’ve tested the Windows version. Feedora once again uses Flare’s navigation, settings and appearance options. We still need to review the updated interface and try the Android test build on a device. After that, we plan to make loading tweets more reliable.
 
-Once each release is approved, you’ll find its full source code here. The Android app (APK) and Windows app will be available for download under **GitHub Releases**. There’s no set release date yet.
+When we release Feedora, you’ll find the full source code for each version here. You’ll be able to download the Android app (APK) and Windows app from **GitHub Releases**. There’s no set release date yet.
 
 [All changes](CHANGELOG.md#english) · [Roadmap](ROADMAP.md#english) · [Deutsch](#deutsch)

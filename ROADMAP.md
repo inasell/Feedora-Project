@@ -6,36 +6,44 @@
 
 [Projektseite](README.md#deutsch) · [Versionshistorie](CHANGELOG.md#deutsch)
 
-**Stand vom 18. Dezember 2026** · Feedora soll dauerhaft lokal und ohne Registrierung nutzbar bleiben. Die Reihenfolge beschreibt die Planung. Feste Termine gibt es noch nicht.
+**Du sollst Feedora auch in Zukunft ohne Konto nutzen können.** Deine Abos, Lesezeichen und Einstellungen speichert die App auf deinem Gerät.
 
-### In der privaten Testfassung
+Stand vom 18. Dezember 2026. Hier siehst du, in welcher Reihenfolge wir die nächsten Funktionen planen. Feste Termine gibt es noch nicht.
 
-[0.0.2](CHANGELOG.md#deutsch) öffnet bekannte öffentliche X-Profile, verwaltet lokale Abos und zeigt verfügbare Beiträge chronologisch an. Profilansichten, Beitragsdetails, Herzen und Lesezeichen sind Teil der Testfassung. Die korrigierte Oberfläche baut auf Flare auf.
+### Was heute schon geht
 
-### Nächste Schritte
+In der privaten Testversion [0.0.2](CHANGELOG.md#deutsch) kannst du öffentliche Tweets lesen und Profilen folgen, ohne dich bei X oder Feedora anzumelden. Die neuesten Tweets stehen oben in deiner Timeline. Du kannst Profile und einzelne Beiträge öffnen, Herzen vergeben und Lesezeichen setzen. Die überarbeitete Oberfläche basiert auf Flare.
 
-1. **0.0.2 prüfen.** Die persönliche Prüfung der korrigierten Oberfläche und der Test auf einem Android-Gerät stehen noch aus.
-2. **X weiter verbessern.** Der Lesezugriff soll zuverlässiger werden. Geplant sind die Prüfung zusätzlicher, frei wählbarer Zugangswege und ein umfassenderer Import von Abos aus QuaX. Gruppen, Lesestatus und Markierungen sollen beim Wechsel des Zugangs erhalten bleiben.
+### Was wir als Nächstes vorhaben
 
-### Nächstes größeres Vorhaben
+1. **Die aktuelle Version testen.** Wir wollen die überarbeitete Oberfläche noch einmal prüfen und Feedora auf einem Android-Gerät ausprobieren.
+2. **Tweets zuverlässiger laden.** Wir wollen weitere Quellen für Tweets prüfen. Du sollst selbst wählen können, welche Quelle Feedora nutzt. Auch nach einem Wechsel soll die App deine Gruppen und Markierungen behalten und sich merken, was du schon gelesen hast.
+3. **Den Umstieg von QuaX erleichtern.** Unser Ziel ist, dass du alle Profile, denen du in QuaX folgst, auf einmal in Feedora übernehmen kannst.
 
-**YouTube-Community-Beiträge** sollen erst nach gesonderter Freigabe untersucht werden. Die Arbeit an **0.0.3 hat noch nicht begonnen**.
+### Was ist mit YouTube?
 
-Zunächst geht es darum, ob sich öffentliche Community-Beiträge ohne Google-Konto lesen und Kanäle dafür lokal abonnieren lassen. Je nach Verfügbarkeit kommen Texte, Bilder, Umfragen und Ergebnisse, öffentliche Reaktionszahlen, Kommentare und Antworten infrage. Videos sind nur als Teil eines Community-Beitrags vorgesehen. Eine allgemeine Übersicht für Videos, Shorts oder Livestreams ist nicht geplant.
+Als Nächstes wollen wir herausfinden, ob du **Community-Beiträge ohne Google-Konto** lesen und Kanäle dafür direkt in Feedora abonnieren kannst. Die Arbeit an Version **0.0.3** hat noch nicht begonnen.
 
-### Danach geplant
+Soweit öffentlich verfügbar, möchten wir Texte, Bilder, Umfragen mit Ergebnissen sowie Kommentare und Antworten anzeigen. Auch die Zahl der Reaktionen soll zu sehen sein. Videos sollen nur erscheinen, wenn sie Teil eines Community-Beitrags sind. Eine eigene Übersicht für Videos, Shorts oder Livestreams ist nicht geplant.
 
-1. **Bluesky** ohne Anmeldung lesen.
-2. **Mastodon** ohne Anmeldung lesen.
-3. **Ansichten und Gruppen** ausbauen. Beiträge sollen sich chronologisch mischen oder nach Quelle trennen lassen. Geplant sind farbige Gruppen, das Ausblenden einzelner Quellen ohne Datenverlust, Suche, Lesestatus sowie lokale Sicherung und Wiederherstellung.
-4. **RSS** in die getrennten und gemeinsamen Ansichten aufnehmen. Vorgesehen sind der Import aus Feeder sowie Import und Export von Abos im OPML-Format.
-5. **Bedienung auf Android und Windows** verbessern, etwa bei der Darstellung von Profilen, Medien und RSS-Artikeln in hellen und dunklen Designs.
-6. **Optionale Synchronisierung** von Abos, Gruppen, Lesezeichen, Lesestatus und Einstellungen zwischen Geräten ermöglichen. Wer möchte, soll die Synchronisierung selbst hosten können.
-7. **Stabilität, Geschwindigkeit und Datenschutz** verbessern und die Datensicherung weiter absichern.
+### Mehr als nur Twitter
 
-### Spätere Veröffentlichung
+Nach den YouTube-Tests planen wir diese Erweiterungen.
 
-Nach gesonderter Freigabe sollen hier der vollständige Quellcode der jeweiligen Veröffentlichung und die fertigen Apps für Android und Windows erscheinen. Für die Downloads sind GitHub Releases mit Installationshinweisen geplant. Lizenztexte und Urheberhinweise gehören ebenfalls dazu.
+1. **Bluesky** – Öffentliche Beiträge ohne Bluesky-Konto lesen.
+2. **Mastodon** – Öffentliche Beiträge ohne Mastodon-Konto lesen.
+3. **Deine Timeline** – Alle Beiträge nach Zeit sortiert oder für jede Plattform getrennt lesen.
+   - Profile in farbigen Gruppen ordnen und Quellen ausblenden, ohne Abos zu verlieren.
+   - Beiträge suchen und erkennen, was du bereits gelesen hast.
+   - Deine Daten auf dem Gerät sichern und wiederherstellen.
+4. **RSS** – Neue Artikel deiner Lieblingswebseiten in Feedora lesen, wahlweise separat oder zusammen mit den anderen Beiträgen. Du sollst Abos aus der App Feeder übernehmen können. Für den Austausch von Abolisten mit anderen Apps planen wir den Import und Export im Dateiformat OPML.
+5. **Android und Windows** – Im hellen und im dunklen Design wollen wir die Anzeige von Profilen, Bildern, Videos und Artikeln verbessern.
+6. **Handy und PC** – Auf Wunsch soll Feedora deine Abos, Gruppen, Lesezeichen, Einstellungen und deinen Lesestand auf beiden Geräten abgleichen. Du sollst dafür auch einen eigenen Server verwenden können. Der Abgleich bleibt freiwillig.
+7. **Zuverlässigkeit und Datenschutz** – Wir wollen Ladezeiten verkürzen, Abstürze vermeiden und deine Daten und Sicherungskopien besser schützen.
+
+### Wo wird es Feedora geben?
+
+Sobald wir Feedora veröffentlichen, findest du hier für jede Version den vollständigen Quellcode, die Lizenztexte und die Hinweise zu den Urhebern. Die Android-App (APK), die Windows-Version und die Anleitung zur Installation stellen wir dann unter **GitHub Releases** bereit.
 
 [Projektseite](README.md#deutsch) · [Versionshistorie](CHANGELOG.md#deutsch) · [English](#english)
 
@@ -45,35 +53,43 @@ Nach gesonderter Freigabe sollen hier der vollständige Quellcode der jeweiligen
 
 [Project overview](README.md#english) · [Changelog](CHANGELOG.md#english)
 
-**As of 18 December 2026** · The goal is to keep Feedora usable locally without registration. The sequence below reflects current plans. There are no fixed dates.
+**Our goal is to keep Feedora usable without an account.** The app stores your subscriptions, bookmarks and settings on your device.
 
-### In the private test build
+As of 18 December 2026, this is the order in which we plan to work on new features. There are no fixed dates yet.
 
-[0.0.2](CHANGELOG.md#english) opens known public X profiles, manages local subscriptions and shows available posts in chronological order. The test build includes profiles, post details, hearts and bookmarks. The revised interface is based on Flare.
+### What works today
 
-### Next steps
+In the private test build [0.0.2](CHANGELOG.md#english), you can read public tweets and follow profiles without signing in to X or Feedora. Your timeline shows the newest tweets first. You can open profiles and individual posts, mark tweets with a heart and add bookmarks. The updated interface is based on Flare.
 
-1. **Review 0.0.2.** A personal review of the revised interface and testing on an Android device are still pending.
-2. **Improve X support.** Plans include making reading more reliable, evaluating additional access options that readers can choose from and expanding support for importing subscriptions from QuaX. Switching access methods should preserve groups, reading progress and marks on posts.
+### What’s next
 
-### Next major area to explore
+1. **Test the current version.** We want to take another look at the updated interface and try Feedora on an Android device.
+2. **Make loading tweets more reliable.** We’ll explore more ways to load tweets and let you choose which one to use. Switching should preserve your groups, the posts you’ve marked and your reading progress.
+3. **Make it easier to switch from QuaX.** Our goal is to let you bring all the profiles you follow in QuaX into Feedora in one go.
 
-Work on **YouTube Community posts** requires separate approval. **Work on 0.0.3 has not started.**
+### What about YouTube?
 
-The first question is whether readers can view public Community posts without a Google account and subscribe to channels locally for these posts. Depending on availability, posts could include text, images, polls and results, public reaction counts, comments and replies. Videos would appear only as part of a Community post. There are no plans for a general feed of videos, Shorts or live streams.
+Next, we want to find out whether you can read **Community posts without a Google account** and follow channels for those posts directly in Feedora. Work on version **0.0.3** hasn’t started yet.
 
-### Later plans
+Depending on what’s publicly available, we’d like to show text, images, polls and results, reaction counts, comments and replies. Videos would appear only as part of a Community post. We don’t plan to add a separate feed for videos, Shorts or live streams.
 
-1. Read **Bluesky** without signing in.
-2. Read **Mastodon** without signing in.
-3. Expand **timelines and groups**. Readers should be able to combine posts chronologically or keep sources separate. Plans include colour-coded groups, hiding individual sources without losing data, search, reading progress, local backups and restoration.
-4. Add **RSS** to separate and combined timelines. Plans include importing subscriptions from Feeder and importing and exporting subscriptions in OPML format.
-5. Improve **usability on Android and Windows**, including how profiles, media and RSS articles appear in light and dark themes.
-6. Offer **optional sync** for subscriptions, groups, bookmarks, reading progress and settings across devices. Readers should be able to self-host the sync service.
-7. Improve **stability, speed and privacy** and make backups more robust.
+### More than just Twitter
 
-### Future releases
+After that, we plan to expand Feedora one step at a time.
 
-Following separate approval, this repository is intended to host the full source code for each release and the finished Android and Windows apps. Downloads through GitHub Releases are planned, along with installation instructions, licence texts and copyright notices.
+1. **Bluesky** – Read public posts without a Bluesky account.
+2. **Mastodon** – Read public posts without a Mastodon account.
+3. **Your timeline** – Read all posts in chronological order or keep each platform separate.
+   - Organise profiles into colour-coded groups and hide sources without losing your subscriptions.
+   - Search for posts and see what you’ve already read.
+   - Back up and restore your data on your device.
+4. **RSS** – Read new articles from your favourite websites separately or alongside other posts. We plan to let you bring over subscriptions from the Feeder app. You’ll also be able to import and export subscription lists in the OPML file format to share them between apps.
+5. **Android and Windows** – Make it easier to browse profiles, view photos and videos and read articles on both platforms, in light and dark themes.
+6. **Phone and PC** – If you choose, Feedora will keep your subscriptions, groups, bookmarks, settings and reading progress in sync across devices. We also plan to let you run this service on your own server. Sync will be optional.
+7. **Reliability and privacy** – We want to shorten loading times, prevent crashes and improve protection for your data and backups.
+
+### Where will Feedora be available?
+
+When we release Feedora, you’ll find the full source code, licence texts and credits for each version here. The Android app (APK), Windows app and installation instructions will be available under **GitHub Releases**.
 
 [Project overview](README.md#english) · [Changelog](CHANGELOG.md#english) · [Deutsch](#deutsch)

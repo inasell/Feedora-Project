@@ -6,31 +6,33 @@
 
 [Projektseite](README.md#deutsch) · [Roadmap](ROADMAP.md#deutsch)
 
-Alle bisherigen Versionen sind interne Entwicklungsstände. Bisher wurde keine Version öffentlich freigegeben.
+Hier siehst du, was sich in Feedora von Version zu Version geändert hat. Alle bisherigen Versionen sind private Testfassungen. Es gibt noch keinen öffentlichen Download.
 
 ### 0.0.2 · 18. Dezember 2026
 
-**Private Testfassung für Android und Windows**
+**Jetzt kannst du in Feedora öffentliche Tweets ohne X-Konto lesen.**
 
-- Öffentliche X-Profile und Beiträge lassen sich direkt in Feedora ohne eigenes X-Konto lesen. Ein bekannter Benutzername oder Profillink führt zur Profilansicht.
-- Lokale Abos bringen die verfügbaren Beiträge mehrerer Profile in eine gemeinsame chronologische Übersicht. Doppelte Beiträge werden dabei zusammengeführt.
-- Ein Beitrag lässt sich in der Detailansicht öffnen. Je nach Quelle sind Medien und öffentliche Zähler verfügbar.
-- Herzen und Lesezeichen markieren Beiträge lokal. Die öffentlichen Zähler auf X bleiben unverändert.
+- **Profile öffnen.** Gib einen Benutzernamen oder Profillink ein und wähle **Profil öffnen**.
+- **Profilen folgen.** Wähle **Lokal abonnieren**. Feedora speichert das Abo auf deinem Gerät und zeigt die Tweets aller abonnierten Profile in deiner Timeline an. Die neuesten stehen oben. Jeder Tweet erscheint nur einmal.
+- **Tweets ansehen.** Öffne einen Beitrag, um mehr zu sehen. Soweit verfügbar, siehst du auch Bilder, Videos und die Anzahl der Likes und Antworten.
+- **Beiträge speichern.** Herzen und Lesezeichen bleiben auf deinem Gerät. Ein Herz in Feedora ändert die Zahl der Likes auf X nicht.
 
-**Oberflächenkorrektur innerhalb von 0.0.2**
+#### Was hat sich am Aussehen geändert?
 
-Die ursprüngliche Flare-Oberfläche mit ihrer Navigation, den Einstellungen und den Gestaltungsmöglichkeiten bildet wieder die Grundlage. Die Versionsnummer bleibt gleich.
+In der überarbeiteten Testfassung findest du wieder die gewohnte Navigation, die Einstellungen und die Designoptionen von Flare. Diese Änderung gehört weiterhin zu Version 0.0.2.
 
-**Prüfstand**
+#### Was haben wir getestet?
 
-Die korrigierte Windows-Fassung wurde gestartet und unter anderem in der Profil- und Detailansicht geprüft. Das Android-Testpaket wurde erstellt. Der Test auf einem Android-Gerät und die persönliche Abnahme der Korrektur stehen aus.
+- **Windows** – Wir haben die App gestartet und unter anderem geprüft, wie Profile und einzelne Tweets angezeigt werden.
+- **Android** – Die Testversion ist fertig. Der Test auf einem Android-Gerät steht noch aus.
+
+Wir prüfen die überarbeitete Oberfläche noch einmal, bevor wir mit der nächsten Version beginnen.
 
 ### 0.0.1 · 17. Dezember 2026
 
-**Erster interner Teststand für Android und Windows**
+**Die ersten Testversionen für Android und Windows**
 
-- Flare diente als Grundlage für die ersten Testpakete beider Plattformen.
-- In einem separaten Test ließ sich ein öffentliches X-Profil samt Beiträgen ohne eigenes X-Konto lesen.
+Wir haben die ersten Versionen auf Basis von Flare erstellt. In einem separaten Test konnten wir bereits ein öffentliches X-Profil öffnen und die Tweets ohne eigenes X-Konto lesen. Mit Version 0.0.2 kam diese Funktion direkt in die App.
 
 [Projektseite](README.md#deutsch) · [Roadmap](ROADMAP.md#deutsch) · [English](#english)
 
@@ -40,30 +42,32 @@ Die korrigierte Windows-Fassung wurde gestartet und unter anderem in der Profil-
 
 [Project overview](README.md#english) · [Roadmap](ROADMAP.md#english)
 
-All versions to date are internal development builds. There have been no public releases.
+Here’s what changed in each version of Feedora. So far, all versions have been private test builds. There’s no public download yet.
 
 ### 0.0.2 · 18 December 2026
 
-**Private test build for Android and Windows**
+**You can now read public tweets in Feedora without an X account.**
 
-- Feedora can now display public X profiles and posts directly without an X account. A known username or profile link opens the profile view.
-- Local subscriptions bring available posts from several profiles together in one chronological timeline. Duplicate posts appear only once.
-- Each post opens in a detail view. Media and public counts appear when the source provides them.
-- Hearts and bookmarks mark posts locally. Public counts on X stay unchanged.
+- **Open profiles.** Enter a username or profile link and select **Open profile**.
+- **Follow profiles.** Select **Subscribe locally** to save a profile on your device. Tweets from the profiles you follow appear together in your timeline, newest first. Duplicate tweets appear only once.
+- **View tweets.** Open a post for details. When available, you’ll also see photos, videos and counts for likes or replies.
+- **Save posts.** Hearts and bookmarks stay on your device. Marking a tweet with a heart in Feedora doesn’t change its like count on X.
 
-**Interface update within 0.0.2**
+#### What changed in the interface?
 
-The original Flare interface once again provides the navigation, settings and appearance options. The version number stays the same.
+The updated test build brings back Flare’s familiar navigation, settings and appearance options. This change is part of version 0.0.2.
 
-**Testing status**
+#### What have we tested?
 
-The revised Windows build was launched and tested, including its profile and post detail views. An Android test package was built. Testing on an Android device and personal sign-off on the revised interface are still pending.
+- **Windows** – We opened the app and checked how it displays profiles and individual tweets.
+- **Android** – The test build is ready. We still need to try it on an Android device.
+
+We’ll review the updated interface again before starting the next version.
 
 ### 0.0.1 · 17 December 2026
 
-**First internal test build for Android and Windows**
+**The first test builds for Android and Windows**
 
-- Flare provided the foundation for the first test packages on both platforms.
-- A separate experiment tested reading a public X profile and its posts without an X account.
+We built the first versions of Feedora on top of Flare. In a separate test, we opened a public X profile and read its tweets without an X account. Version 0.0.2 brought this feature into the app.
 
 [Project overview](README.md#english) · [Roadmap](ROADMAP.md#english) · [Deutsch](#deutsch)
