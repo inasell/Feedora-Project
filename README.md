@@ -10,7 +10,7 @@
 
 Du kannst öffentliche Tweets lesen, deinen Lieblingsprofilen folgen und Beiträge speichern. Dafür musst du dich nirgendwo registrieren oder anmelden.
 
-Feedora ist ein kostenloser Twitter-Client für **Android und Windows**. Wir testen die App derzeit im privaten Kreis.
+Feedora ist ein kostenloser Twitter-Client für **Android und Windows**. Wir entwickeln Feedora mit **OpenAI Codex**. Wir testen die App derzeit im privaten Kreis.
 
 ### Was du ohne Anmeldung machen kannst
 
@@ -71,7 +71,7 @@ Nach der Freigabe findest du hier den vollständigen Quellcode der jeweiligen Ve
 
 You can read public tweets, follow your favourite profiles and save posts without signing up or logging in anywhere.
 
-Feedora is a free Twitter client for **Android and Windows**. The app is currently in private testing.
+Feedora is a free Twitter client for **Android and Windows**. We’re building Feedora with **OpenAI Codex**. The app is currently in private testing.
 
 ### What you can do without signing in
 
